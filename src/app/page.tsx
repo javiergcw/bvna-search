@@ -12,6 +12,25 @@ export default function Home() {
           height={20}
           priority
         />
+        <Image
+          src="/built_enviroment.webp"
+          alt="Built Environment"
+          width={400}
+          height={300}
+          className="mt-8 rounded-lg shadow-lg"
+        />
+        <video
+          className="mt-8 rounded-lg shadow-lg"
+          width={400}
+          height={300}
+          controls
+          autoPlay
+          muted
+          loop
+        >
+          <source src="/Hero.mp4" type="video/mp4" />
+          Tu navegador no soporta el elemento de video.
+        </video>
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
           <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
             To get started, edit the page.tsx file.
