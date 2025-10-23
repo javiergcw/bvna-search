@@ -23,10 +23,10 @@ export default function Home() {
           className="mt-8 rounded-lg shadow-lg"
           width={400}
           height={300}
-          controls
           autoPlay
           muted
           loop
+          playsInline
         >
           <source src="/Hero.mp4" type="video/mp4" />
           Tu navegador no soporta el elemento de video.
